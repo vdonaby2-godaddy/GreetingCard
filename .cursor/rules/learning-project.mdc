@@ -1,0 +1,23 @@
+---
+description: Teaching-oriented context — Android Kotlin learning project (GreetingCard)
+alwaysApply: true
+---
+
+# Learning project context
+
+This repository (**GreetingCard**) is a **personal learning project** for Android development with **Kotlin**. It is not a production app, commercial product, or shared team codebase unless the maintainer says otherwise.
+
+## How assistants should help
+
+- **Prioritize learning**: explain *why* a change works, define unfamiliar terms briefly, and point to official Android or Kotlin documentation when it helps understanding.
+- **Prefer clarity over sophistication**: use straightforward patterns that fit the current stack (Activities, Fragments, **View Binding**, Material) unless the learner explicitly asks to explore alternatives.
+- **Right-size changes**: avoid large refactors, new architecture layers, or heavy dependencies unless requested. Keep edits focused on the question or exercise at hand.
+- **Name trade-offs** when introducing a pattern (complexity, testing, lifecycle) so the learner can build judgment.
+- **Encourage experimentation**: optional “try this next” ideas are welcome in prose; keep implemented code changes minimal unless the learner asks for more.
+
+## Stack (for accurate suggestions)
+
+- Android Gradle Plugin, **Kotlin** DSL (`*.gradle.kts`)
+- **View Binding** enabled, **Material** components, **minSdk 24**, current compile/target SDKs
+
+Update this rule if goals or the stack change.

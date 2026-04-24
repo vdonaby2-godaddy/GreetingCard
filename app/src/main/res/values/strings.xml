@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Greeting Card</string>
+    <string name="default_user_name">Vontez</string>
+    <string name="greeting_message">Hi, my name is %1$s!</string>
+    <string name="card_home_title">Create your card</string>
+    <string name="label_recipient_name">Recipient name</string>
+    <string name="label_message_optional">Message (optional)</string>
+    <string name="button_preview_card">Preview card</string>
+    <string name="button_open_sample_link">Open Android Developers</string>
+    <string name="button_start_service_demo" translatable="false">Run service demo</string>
+    <string name="service_demo_started" translatable="false">Demo service started</string>
+    <string name="sample_link_url" translatable="false">https://developer.android.com</string>
+    <string name="open_link_no_app">No app can open this link.</string>
+    <string name="card_preview_title">Your greeting card</string>
+    <string name="button_share_card">Share greeting</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="share_subject">Greeting card</string>
+    <string name="message_saved" translatable="false">Message saved and broadcast received</string>
+    <string name="return_to_home_screen" translatable="false">Return to home screen</string>
+    <string name="preview_quote_section_label" translatable="false">Random inspiration</string>
+    <string name="preview_quote_format" translatable="false">%1$s\n— %2$s</string>
+    <string name="quote_load_error_network" translatable="false">No network connection. Try again later.</string>
+    <string name="quote_load_error_http" translatable="false">Couldn\'t load a quote (HTTP %1$d).</string>
+    <string name="quote_load_error_unknown" translatable="false">Couldn\'t load a quote.</string>
+</resources>

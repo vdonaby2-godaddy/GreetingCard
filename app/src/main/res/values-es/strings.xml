@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tarjeta de felicitación</string>
+    <string name="default_user_name">Vontez</string>
+    <string name="greeting_message">¡Hola, me llamo %1$s!</string>
+    <string name="card_home_title">Crea tu tarjeta</string>
+    <string name="label_recipient_name">Nombre del destinatario</string>
+    <string name="label_message_optional">Mensaje (opcional)</string>
+    <string name="button_preview_card">Vista previa</string>
+    <string name="button_open_sample_link">Abrir Android Developers</string>
+    <string name="open_link_no_app">Ninguna app puede abrir este enlace.</string>
+    <string name="card_preview_title">Tu tarjeta de felicitación</string>
+    <string name="button_share_card">Compartir saludo</string>
+    <string name="share_chooser_title">Compartir con</string>
+    <string name="share_subject">Tarjeta de felicitación</string>
+</resources>
